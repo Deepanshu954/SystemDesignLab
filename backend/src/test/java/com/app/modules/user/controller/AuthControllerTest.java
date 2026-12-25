@@ -97,4 +97,14 @@ class AuthControllerTest {
                 .andExpect(jsonPath("$.success").value(true))
                 .andExpect(jsonPath("$.data.email").value("student@systemdesignlab.dev"));
     }
+
+    @Test
+    void login_AdminAccountFromTheFirstMigration_NoLongerWorks() throws Exception {
+        LoginRequest request = new LoginRequest("admin@systemdesignlab.dev", "Password123!");
+
+        mockMvc.perform(post("/api/v1/auth/login")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content(objectMapper.writeValueAsString(request)))
+                .andExpect(status().isUnauthorized());
+    }
 }

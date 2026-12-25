@@ -188,7 +188,7 @@ export default function BeginnersInterviewPrepPage() {
       {/* Next Steps */}
       <div className="mt-12 p-6 rounded-2xl border border-slate-800 bg-slate-900/50 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div>
-          <h3 className="text-base font-bold text-white">Ready to examine a real 24-step case study?</h3>
+          <h3 className="text-base font-bold text-white">Ready for a full case study?</h3>
           <p className="text-xs text-slate-400 mt-1">Review the complete Distributed URL Shortener blueprint.</p>
         </div>
         <Link

@@ -66,18 +66,18 @@ export default function CaseStudiesPage() {
           Flagship System Design Case Studies
         </h1>
         <p className="mt-2 text-lg text-slate-400 max-w-3xl">
-          Complete, end-to-end architectures modeled with real capacity math, component diagrams, failure mode analyses, and production trade-offs. No hand-waving.
+          Complete, end-to-end architectures modeled with real capacity math, component diagrams, failure mode analyses, and production trade-offs.
         </p>
       </div>
 
       {/* Stats Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
         <div className="rounded-xl border border-slate-800 bg-slate-900/50 p-4">
-          <div className="text-2xl font-bold text-white">24 Steps</div>
-          <div className="text-xs text-slate-400 mt-1">Rigorous architectural blueprint format</div>
+          <div className="text-2xl font-bold text-white">4 Studies</div>
+          <div className="text-xs text-slate-400 mt-1">URL shortener, rate limiter, notifications, chat</div>
         </div>
         <div className="rounded-xl border border-slate-800 bg-slate-900/50 p-4">
-          <div className="text-2xl font-bold text-blue-400">100% Quantitative</div>
+          <div className="text-2xl font-bold text-blue-400">Numbers First</div>
           <div className="text-xs text-slate-400 mt-1">DAU, QPS, RAM, Bandwidth & Storage math</div>
         </div>
         <div className="rounded-xl border border-slate-800 bg-slate-900/50 p-4">
@@ -171,7 +171,7 @@ export default function CaseStudiesPage() {
 
               <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
                 <span className="text-xs text-slate-500 font-mono">
-                  24-Step Blueprint
+                  Case study
                 </span>
                 <span className="text-sm font-semibold text-blue-400 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
                   Explore Architecture <ArrowRight className="w-4 h-4" />

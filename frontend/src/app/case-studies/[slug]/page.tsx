@@ -154,7 +154,7 @@ export default async function CaseStudyDetailPage({ params }: CaseStudyPageProps
             title={`${study.title} — System Topology`}
           />
 
-          {/* Full 24-Step Markdown Content */}
+          {/* Case study text */}
           <MarkdownRenderer content={study.fullContentMarkdown} />
 
           {/* Footer Navigation */}

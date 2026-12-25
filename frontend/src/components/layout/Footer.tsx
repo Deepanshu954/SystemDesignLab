@@ -17,7 +17,7 @@ export const Footer: React.FC = () => {
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed max-w-sm">
               An authoritative, search-optimized technical knowledge hub for BTech students and backend software engineers.
-              Original 24-step case studies, interactive capacity estimation, and verified distributed systems blueprints.
+              Case studies, a capacity calculator and interview practice for system design.
             </p>
             <div className="flex items-center gap-2 text-xs text-slate-500 pt-2">
               <ShieldCheck className="w-4 h-4 text-emerald-400" />

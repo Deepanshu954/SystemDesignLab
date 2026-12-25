@@ -29,9 +29,6 @@ export const Header: React.FC = () => {
               <span className="font-bold text-lg tracking-tight text-white group-hover:text-cyan-400 transition-colors">
                 System Design <span className="text-cyan-400">Lab</span>
               </span>
-              <span className="text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded bg-cyan-950 border border-cyan-800 text-cyan-300">
-                PROD
-              </span>
             </div>
           </div>
         </Link>

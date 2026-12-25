@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-# Support direct command execution if custom arguments are passed (e.g. docker run seo bash)
+# Support direct command execution if custom arguments are passed (e.g. docker run systemdesignlab bash)
 if [ "$#" -gt 0 ]; then
     exec "$@"
 fi
