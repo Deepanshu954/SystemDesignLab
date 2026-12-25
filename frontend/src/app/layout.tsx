@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: '%s | System Design Lab',
   },
   description:
-    'An authoritative system design knowledge hub for BTech students and backend software engineers. 24-step flagship case studies, interactive capacity estimation, and interview blueprints.',
+    'A system design study site for BTech students and backend software engineers. case studies, interactive capacity estimation, and interview blueprints.',
   keywords: [
     'system design',
     'system design interview',
@@ -22,23 +22,23 @@ export const metadata: Metadata = {
     'distributed systems',
     'backend architecture',
   ],
-  authors: [{ name: 'System Design Lab Team' }],
-  creator: 'System Design Lab Team',
-  metadataBase: new URL('https://systemdesignlab.dev'),
+  authors: [{ name: 'Deepanshu Chauhan' }],
+  creator: 'Deepanshu Chauhan',
+  metadataBase: new URL('https://systemdes.vercel.app'),
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://systemdesignlab.dev',
+    url: 'https://systemdes.vercel.app',
     title: 'System Design Lab — Practical System Design & Backend Engineering Hub',
     description:
-      'Learn production-grade system design concepts, explore 24-step flagship case studies, and calculate capacity math with interactive tools.',
+      'Learn production-grade system design concepts, explore case studies, and calculate capacity math with interactive tools.',
     siteName: 'System Design Lab',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'System Design Lab — Practical System Design & Backend Engineering Hub',
     description:
-      'Production-grade system design concepts, 24-step case studies, and interactive capacity estimation.',
+      'Production-grade system design concepts, case studies, and interactive capacity estimation.',
   },
   robots: {
     index: true,
@@ -55,9 +55,9 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'System Design Lab',
-    url: 'https://systemdesignlab.dev',
-    logo: 'https://systemdesignlab.dev/logo.png',
-    sameAs: ['https://github.com/deepanshu954/SystemDesignLab'],
+    url: 'https://systemdes.vercel.app',
+    logo: 'https://systemdes.vercel.app/favicon.svg',
+    sameAs: ['https://github.com/Deepanshu954/SystemDesignLab'],
   };
 
   return (

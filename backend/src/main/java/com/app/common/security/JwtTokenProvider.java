@@ -2,6 +2,8 @@ package com.app.common.security;
 
 import io.jsonwebtoken.*;
 import io.jsonwebtoken.security.Keys;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 
@@ -13,6 +15,8 @@ import java.util.UUID;
 @Component
 public class JwtTokenProvider {
 
+    private static final Logger log = LoggerFactory.getLogger(JwtTokenProvider.class);
+
     private final SecretKey key;
     private final long expirationMs;
     private final long refreshExpirationMs;
@@ -21,9 +25,17 @@ public class JwtTokenProvider {
             @Value("${app.jwt.secret}") String secret,
             @Value("${app.jwt.expiration-ms:900000}") long expirationMs,
             @Value("${app.jwt.refresh-expiration-ms:604800000}") long refreshExpirationMs) {
-        this.key = Keys.hmacShaKeyFor(secret.getBytes(StandardCharsets.UTF_8));
+        this.key = createKey(secret);
         this.expirationMs = expirationMs;
         this.refreshExpirationMs = refreshExpirationMs;
+    }
+
+    private static SecretKey createKey(String secret) {
+        if (secret == null || secret.isBlank()) {
+            log.warn("No JWT secret is set. Using a random key, so logins end when the server restarts.");
+            return Jwts.SIG.HS512.key().build();
+        }
+        return Keys.hmacShaKeyFor(secret.getBytes(StandardCharsets.UTF_8));
     }
 
     public String generateToken(UUID userId, String email, String role) {

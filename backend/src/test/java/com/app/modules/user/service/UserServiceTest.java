@@ -104,4 +104,17 @@ class UserServiceTest {
                 .isInstanceOf(BadCredentialsException.class)
                 .hasMessageContaining("Invalid email or password");
     }
+
+    @Test
+    void login_DeactivatedAccount_IsRefused() {
+        LoginRequest request = new LoginRequest("test@test.com", "Password123!");
+        User user = new User("test@test.com", "hashed-pwd", "Test User", UserRole.ROLE_STUDENT);
+        user.setId(UUID.randomUUID());
+        user.setActive(false);
+
+        when(userRepository.findByEmailIgnoreCase("test@test.com")).thenReturn(Optional.of(user));
+        when(passwordEncoder.matches("Password123!", "hashed-pwd")).thenReturn(true);
+
+        assertThatThrownBy(() -> userService.login(request)).isInstanceOf(BadCredentialsException.class);
+    }
 }

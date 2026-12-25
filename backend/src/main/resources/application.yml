@@ -41,7 +41,8 @@ springdoc:
 
 app:
   jwt:
-    secret: ${JWT_SECRET:c3lzdGVtLWRlc2lnbi1sYWItc3VwZXItc2VjcmV0LWtleS1mb3Itand0LWF1dGhlbnRpY2F0aW9uLXByb2R1Y3Rpb24tbXVzdC1iZS02NC1ieXRlcy1sb25n}
+    # Without a key of its own, the server makes a random one and logins end when it restarts.
+    secret: ${JWT_SECRET:}
     expiration-ms: 900000 # 15 minutes
     refresh-expiration-ms: 604800000 # 7 days
   cors:

@@ -51,7 +51,8 @@ public class UserService {
         User user = userRepository.findByEmailIgnoreCase(request.email().trim())
                 .orElseThrow(() -> new BadCredentialsException("Invalid email or password"));
 
-        if (!passwordEncoder.matches(request.password(), user.getPasswordHash())) {
+        boolean passwordMatches = passwordEncoder.matches(request.password(), user.getPasswordHash());
+        if (!passwordMatches || !Boolean.TRUE.equals(user.getActive())) {
             throw new BadCredentialsException("Invalid email or password");
         }
 

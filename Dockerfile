@@ -1,5 +1,5 @@
 # Multi-stage Dockerfile: All-in-One Full-Stack Standalone Container (Frontend + Backend + PostgreSQL)
-# Image Name / Tag: seo (also tagged sdl & systemdesignlab)
+# Image name: systemdesignlab
 
 # Build Stage 1: Backend (Spring Boot 3.3.4, Java 21)
 FROM maven:3.9.9-eclipse-temurin-21-alpine AS backend-builder

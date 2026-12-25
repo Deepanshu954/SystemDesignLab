@@ -28,7 +28,7 @@ export default async function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-950/80 border border-cyan-700/50 text-cyan-300 text-xs font-semibold mb-6">
             <Sparkles className="w-3.5 h-3.5 text-cyan-400" />
-            <span>Structured 24-Step Production Blueprints for Engineers</span>
+            <span>Case studies, capacity math and interview practice</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-white max-w-4xl mx-auto leading-tight sm:leading-tight">
@@ -36,7 +36,7 @@ export default async function HomePage() {
           </h1>
 
           <p className="mt-6 text-lg sm:text-xl text-slate-400 max-w-2xl mx-auto leading-relaxed">
-            The definitive technical knowledge hub for BTech placement candidates and early-career software engineers. 
+            A free study site for BTech placement candidates and early-career software engineers. 
             Original case studies, real back-of-the-envelope math, and runnable backend APIs.
           </p>
 
@@ -63,8 +63,8 @@ export default async function HomePage() {
             <div className="flex items-center gap-3">
               <CheckCircle2 className="w-5 h-5 text-emerald-400 flex-shrink-0" />
               <div>
-                <div className="font-bold text-white text-sm">24-Step Format</div>
-                <div className="text-xs text-slate-400">Standardized case studies</div>
+                <div className="font-bold text-white text-sm">Four Case Studies</div>
+                <div className="text-xs text-slate-400">With diagrams and trade-offs</div>
               </div>
             </div>
             <div className="flex items-center gap-3">
@@ -77,7 +77,7 @@ export default async function HomePage() {
             <div className="flex items-center gap-3">
               <CheckCircle2 className="w-5 h-5 text-emerald-400 flex-shrink-0" />
               <div>
-                <div className="font-bold text-white text-sm">Live REST API</div>
+                <div className="font-bold text-white text-sm">REST API</div>
                 <div className="text-xs text-slate-400">Spring Boot 3.3.x backend</div>
               </div>
             </div>
@@ -137,7 +137,7 @@ export default async function HomePage() {
               </div>
 
               <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs text-slate-400">
-                <span className="text-cyan-400 font-medium">Explore 24-Step Breakdown →</span>
+                <span className="text-cyan-400 font-medium">Read the case study →</span>
                 <span className="text-slate-500 uppercase">{study.category}</span>
               </div>
             </Link>
